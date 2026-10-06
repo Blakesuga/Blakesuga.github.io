@@ -2,3 +2,5 @@
 
 
 Personal website made with React and Vite.
+
+****IN PROGRESS*****
